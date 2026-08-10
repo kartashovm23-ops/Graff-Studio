@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Studio Graff//Booking Request//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:SG-6813@studiograff.example
+DTSTAMP:20260805T160546Z
+DTSTART:20261012T143000
+DTEND:20261012T143000
+SUMMARY:Studio Graff tattoo request — Blackwork
+DESCRIPTION:Booking reference: SG-6813\nArtist: Maya Stone\nStyle: Blackwork\nThis is a booking REQUEST. It is confirmed only once the studio contacts you.
+LOCATION:Studio Graff\, Havnegade 14\, 4700 Næstved\, Denmark
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR
