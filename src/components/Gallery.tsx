@@ -61,7 +61,8 @@ export function Gallery() {
                     alt={`${item.title} — ${item.style} tattoo by ${item.artist}`}
                     fill
                     sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                    className="bg-black object-contain"
+                    className="bg-charcoal object-cover"
+                    style={{ objectPosition: item.focalPoint ?? "center" }}
                   />
                   <span className="sr-only">{item.title}</span>
                 </button>

@@ -23,6 +23,13 @@ export interface GalleryItem {
   image: string;
   /** Taller cards create the masonry effect. */
   tall?: boolean;
+  /**
+   * CSS object-position for the card thumbnail (e.g. "center", "center 30%").
+   * Lets a specific crop keep the tattoo's key detail in frame when the
+   * source photo's aspect ratio doesn't exactly match the card. Defaults
+   * to "center" when omitted.
+   */
+  focalPoint?: string;
 }
 
 export interface Artist {

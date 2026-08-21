@@ -71,6 +71,10 @@ export const galleryItems: GalleryItem[] = [
     icon: "rose",
     gradient: ["#171717", "#135DFF"],
     image: "/images/gallery/g07-blackwork-ornamental-v2.png",
+    // Source photo is a 2:3 portrait crop but this card is 3:4 (not tall),
+    // so a plain center crop trims close to the shoulder motif at the top.
+    // Bias the crop upward to keep it in frame.
+    focalPoint: "center 30%",
   },
   {
     id: "g8",
